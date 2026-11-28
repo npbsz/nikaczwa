@@ -14,13 +14,7 @@ const LOGOS = [
   { file: 'textar-3.svg', alt: 'Textar logo' }
 ];
 
-const AUTOPLAY_DELAY = 4000;
-
-function getVisibleSlides() {
-  if (window.matchMedia('(max-width: 575px)').matches) return 2;
-  if (window.matchMedia('(max-width: 900px)').matches) return 3;
-  return 4;
-}
+const SCROLL_SPEED = 45; // pixels per second
 
 function createSlides(track, logos, isClone) {
   logos.forEach(function (logo) {
@@ -39,15 +33,13 @@ function createSlides(track, logos, isClone) {
   });
 }
 
-function updatePosition(track, index, visibleSlides) {
+function getLoopWidth(track) {
   const slides = track.querySelectorAll('.swiper-slide');
-  if (!slides.length) return;
+  if (!slides.length) return 0;
 
   const gap = parseFloat(window.getComputedStyle(track).gap) || 0;
   const slideWidth = slides[0].getBoundingClientRect().width;
-  track.style.transform = 'translateX(-' + (index * (slideWidth + gap)) + 'px)';
-  track.setAttribute('data-position', String(index));
-  track.setAttribute('aria-label', 'Partner logo ' + (Math.min(index, LOGOS.length - 1) + 1) + ' of ' + LOGOS.length);
+  return LOGOS.length * (slideWidth + gap);
 }
 
 export function initSwiper() {
@@ -60,44 +52,55 @@ export function initSwiper() {
   createSlides(track, LOGOS, false);
   createSlides(track, LOGOS, true);
 
-  let index = 0;
-  let visibleSlides = getVisibleSlides();
-  let timer = null;
+  let offset = 0;
+  let loopWidth = getLoopWidth(track);
+  let rafId = null;
+  let lastTime = null;
   let paused = false;
 
-  function render() {
-    visibleSlides = Math.min(getVisibleSlides(), LOGOS.length);
-    index = index % LOGOS.length;
-    updatePosition(track, index, visibleSlides);
+  function applyTransform() {
+    track.style.transform = 'translate3d(-' + offset + 'px, 0, 0)';
   }
 
-  function resetToFirstSlide() {
-    track.style.transition = 'none';
-    index = 0;
-    updatePosition(track, index, visibleSlides);
-    track.offsetHeight;
-    track.style.transition = '';
+  function handleResize() {
+    const prevWidth = loopWidth;
+    loopWidth = getLoopWidth(track);
+    if (prevWidth > 0 && loopWidth > 0) {
+      offset = (offset / prevWidth) * loopWidth;
+    } else {
+      offset = 0;
+    }
+    applyTransform();
   }
 
   function stopAutoplay() {
-    if (timer !== null) {
-      window.clearInterval(timer);
-      timer = null;
+    if (rafId !== null) {
+      window.cancelAnimationFrame(rafId);
+      rafId = null;
     }
+    lastTime = null;
+  }
+
+  function step(timestamp) {
+    if (paused) return;
+
+    if (lastTime !== null && loopWidth > 0) {
+      const dt = Math.min((timestamp - lastTime) / 1000, 0.05);
+      offset += SCROLL_SPEED * dt;
+      if (offset >= loopWidth) {
+        offset -= loopWidth;
+      }
+      applyTransform();
+    }
+
+    lastTime = timestamp;
+    rafId = window.requestAnimationFrame(step);
   }
 
   function startAutoplay() {
     stopAutoplay();
     if (paused || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-    timer = window.setInterval(function () {
-      index += 1;
-      updatePosition(track, index, visibleSlides);
-
-      if (index === LOGOS.length) {
-        window.setTimeout(resetToFirstSlide, 420);
-      }
-    }, AUTOPLAY_DELAY);
+    rafId = window.requestAnimationFrame(step);
   }
 
   function setPaused(value) {
@@ -115,9 +118,9 @@ export function initSwiper() {
   document.addEventListener('visibilitychange', function () {
     setPaused(document.hidden);
   });
-  window.addEventListener('resize', render);
+  window.addEventListener('resize', handleResize);
 
-  render();
+  applyTransform();
   startAutoplay();
 }
 
