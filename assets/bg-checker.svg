@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2176">
+  <g fill="#000">
+    <!-- top-left cell: original position -->
+    <path d="m287 45 98-16 66 28-104 17z"/>
+    <path d="m287 45 60 29v77l-60-33z"/>
+    <path d="m347 74 104-17v77l-104 17z"/>
+    <path d="m0 16 56 35-1 852-55-33z"/>
+    <path d="m56 232 81 286v372l-82 13z"/>
+    <path d="M0 16 83 0l61 35-83 16z"/>
+    <path d="m0 16 61 35 286 1037-69-48L56 232z"/>
+    <path d="m61 51 83-16 143 487v349z"/>
+    <path d="m287 189 94-18 70 35-104 19z"/>
+    <path d="m287 189 60 36v865l-60-216z"/>
+    <path d="m790 108 153-26 57 18-169 34z"/>
+    <path d="m459 390 331-282 41 26-342 293zm-8 138 162 176-65-35-97-117z"/>
+    <path d="m451 687 97-18 65 35-162 33z"/>
+    <path d="m658 787 34-7 169 203-58-28z"/>
+    <path fill-rule="evenodd" d="m347 225 104-19v175l38 46 342-293 169-34-436 383 414 461-117 39-169-203-241 47v242l-104 19Zm104 303v209l162-33Z"/>
+    <!-- bottom-right cell: offset by 1000 1088 -->
+    <path transform="translate(1000,1088)" d="m287 45 98-16 66 28-104 17z"/>
+    <path transform="translate(1000,1088)" d="m287 45 60 29v77l-60-33z"/>
+    <path transform="translate(1000,1088)" d="m347 74 104-17v77l-104 17z"/>
+    <path transform="translate(1000,1088)" d="m0 16 56 35-1 852-55-33z"/>
+    <path transform="translate(1000,1088)" d="m56 232 81 286v372l-82 13z"/>
+    <path transform="translate(1000,1088)" d="M0 16 83 0l61 35-83 16z"/>
+    <path transform="translate(1000,1088)" d="m0 16 61 35 286 1037-69-48L56 232z"/>
+    <path transform="translate(1000,1088)" d="m61 51 83-16 143 487v349z"/>
+    <path transform="translate(1000,1088)" d="m287 189 94-18 70 35-104 19z"/>
+    <path transform="translate(1000,1088)" d="m287 189 60 36v865l-60-216z"/>
+    <path transform="translate(1000,1088)" d="m790 108 153-26 57 18-169 34z"/>
+    <path transform="translate(1000,1088)" d="m459 390 331-282 41 26-342 293zm-8 138 162 176-65-35-97-117z"/>
+    <path transform="translate(1000,1088)" d="m451 687 97-18 65 35-162 33z"/>
+    <path transform="translate(1000,1088)" d="m658 787 34-7 169 203-58-28z"/>
+    <path transform="translate(1000,1088)" fill-rule="evenodd" d="m347 225 104-19v175l38 46 342-293 169-34-436 383 414 461-117 39-169-203-241 47v242l-104 19Zm104 303v209l162-33Z"/>
+  </g>
+</svg>

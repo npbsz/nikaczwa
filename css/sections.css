@@ -167,7 +167,7 @@
 
 /* ── 2. Services Section ─────────────────────────────────── */
 .services-section {
-  background: var(--color-white);
+  background-color: var(--color-white);
   padding-block: var(--section-py);
 }
 
@@ -315,7 +315,7 @@
 
 /* ── 3. Partner Brands Swiper ───────────────────────────── */
 .brands-swiper-section {
-  background: var(--color-surface-1);
+  background-color: var(--color-surface-1);
   border-block: 1px solid var(--color-border);
   padding-block: 1rem;
 }
@@ -356,7 +356,7 @@
 
 /* ── 3. Online Booking Section ───────────────────────────── */
 .booking-section {
-  background: var(--color-surface-1);
+  background-color: var(--color-surface-1);
   padding-block: var(--section-py);
 }
 
@@ -374,8 +374,36 @@
 
 /* ── 4. Location & Map Section ───────────────────────────── */
 .location-section {
-  background: var(--color-white);
+  background-color: var(--color-white);
   padding-block: var(--section-py);
+}
+
+/* ── Logo Pattern Texture ─────────────── */
+.services-section,
+.booking-section,
+.location-section {
+  position: relative;
+  isolation: isolate;
+}
+
+.services-section::before,
+.booking-section::before,
+.location-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: var(--color-primary);
+  opacity: 0.055;
+  -webkit-mask-image: url('../assets/bg-checker.svg');
+  mask-image: url('../assets/bg-checker.svg');
+  -webkit-mask-repeat: space;
+  mask-repeat: space;
+  -webkit-mask-size: 104px 114px;
+  mask-size: 104px 114px;
+  -webkit-mask-position: 0 0;
+  mask-position: 0 0;
 }
 
 .location-grid {

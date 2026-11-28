@@ -1,7 +1,8 @@
 /**
  * ============================================================
  *  NIKA AUTOSERWIS - BRANDS SWIPER MODULE (js/modules/swiper.js)
- *  Native, dependency-free carousel for partner logos.
+ *  Native, dependency-free infinite marquee for partner logos.
+ *  Uses a CSS @keyframes animation for a truly seamless loop.
  * ============================================================
  */
 
@@ -14,7 +15,7 @@ const LOGOS = [
   { file: 'textar-3.svg', alt: 'Textar logo' }
 ];
 
-const SCROLL_SPEED = 45; // pixels per second
+const SCROLL_DURATION = 18; // seconds for one full loop
 
 function createSlides(track, logos, isClone) {
   logos.forEach(function (logo) {
@@ -24,7 +25,7 @@ function createSlides(track, logos, isClone) {
 
     const image = document.createElement('img');
     image.src = 'assets/logos/' + logo.file;
-    image.alt = logo.alt;
+    image.alt = isClone ? '' : logo.alt;
     image.loading = 'lazy';
     if (isClone) image.setAttribute('aria-hidden', 'true');
 
@@ -33,10 +34,24 @@ function createSlides(track, logos, isClone) {
   });
 }
 
-function getLoopWidth(track) {
-  const slides = track.querySelectorAll('.swiper-slide');
-  if (!slides.length) return 0;
+function injectKeyframes(loopPx) {
+  const existing = document.getElementById('swiper-keyframes');
+  if (existing) existing.remove();
 
+  const style = document.createElement('style');
+  style.id = 'swiper-keyframes';
+  style.textContent = [
+    '@keyframes swiperMarquee {',
+    '  from { transform: translate3d(0, 0, 0); }',
+    '  to   { transform: translate3d(-' + loopPx + 'px, 0, 0); }',
+    '}'
+  ].join('\n');
+  document.head.appendChild(style);
+}
+
+function getLoopWidth(track) {
+  const slides = track.querySelectorAll('.swiper-slide:not(.swiper-slide--clone)');
+  if (!slides.length) return 0;
   const gap = parseFloat(window.getComputedStyle(track).gap) || 0;
   const slideWidth = slides[0].getBoundingClientRect().width;
   return LOGOS.length * (slideWidth + gap);
@@ -49,81 +64,47 @@ export function initSwiper() {
   const track = swiper.querySelector('.swiper-wrapper');
   if (!track) return;
 
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
   createSlides(track, LOGOS, false);
   createSlides(track, LOGOS, true);
 
-  let offset = 0;
-  let loopWidth = getLoopWidth(track);
-  let rafId = null;
-  let lastTime = null;
-  let paused = false;
+  function applyAnimation() {
+    const loopPx = getLoopWidth(track);
+    if (!loopPx) return;
 
-  function applyTransform() {
-    track.style.transform = 'translate3d(-' + offset + 'px, 0, 0)';
+    injectKeyframes(loopPx);
+    track.style.animation = 'swiperMarquee ' + SCROLL_DURATION + 's linear infinite';
   }
 
-  function handleResize() {
-    const prevWidth = loopWidth;
-    loopWidth = getLoopWidth(track);
-    if (prevWidth > 0 && loopWidth > 0) {
-      offset = (offset / prevWidth) * loopWidth;
-    } else {
-      offset = 0;
-    }
-    applyTransform();
+  function pauseAnimation() {
+    track.style.animationPlayState = 'paused';
   }
 
-  function stopAutoplay() {
-    if (rafId !== null) {
-      window.cancelAnimationFrame(rafId);
-      rafId = null;
-    }
-    lastTime = null;
+  function resumeAnimation() {
+    track.style.animationPlayState = 'running';
   }
 
-  function step(timestamp) {
-    if (paused) return;
-
-    if (lastTime !== null && loopWidth > 0) {
-      const dt = Math.min((timestamp - lastTime) / 1000, 0.05);
-      offset += SCROLL_SPEED * dt;
-      if (offset >= loopWidth) {
-        offset -= loopWidth;
-      }
-      applyTransform();
-    }
-
-    lastTime = timestamp;
-    rafId = window.requestAnimationFrame(step);
-  }
-
-  function startAutoplay() {
-    stopAutoplay();
-    if (paused || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    rafId = window.requestAnimationFrame(step);
-  }
-
-  function setPaused(value) {
-    paused = value;
-    if (paused) stopAutoplay();
-    else startAutoplay();
-  }
-
-  swiper.addEventListener('mouseenter', function () { setPaused(true); });
-  swiper.addEventListener('mouseleave', function () { setPaused(false); });
-  swiper.addEventListener('focusin', function () { setPaused(true); });
+  swiper.addEventListener('mouseenter', pauseAnimation);
+  swiper.addEventListener('mouseleave', resumeAnimation);
+  swiper.addEventListener('focusin', pauseAnimation);
   swiper.addEventListener('focusout', function (event) {
-    if (!swiper.contains(event.relatedTarget)) setPaused(false);
+    if (!swiper.contains(event.relatedTarget)) resumeAnimation();
   });
   document.addEventListener('visibilitychange', function () {
-    setPaused(document.hidden);
+    if (document.hidden) pauseAnimation(); else resumeAnimation();
   });
-  window.addEventListener('resize', handleResize);
 
-  applyTransform();
-  startAutoplay();
+  window.addEventListener('resize', function () {
+    track.style.animation = 'none';
+    requestAnimationFrame(applyAnimation);
+  });
+
+  // Wait for images to give slides their real widths before measuring
+  requestAnimationFrame(applyAnimation);
 }
 
 if (typeof window !== 'undefined') {
   window.NikaSwiper = { init: initSwiper };
 }
+
