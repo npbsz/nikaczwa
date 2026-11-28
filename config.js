@@ -47,7 +47,7 @@ export const config = {
       city: "Częstochowa",
       full: "ul. Kiedrzyńska 14, 42-202 Częstochowa"
     },
-    nip: "1234567890",
+    nip: "9491526086",
 
     // ----------------------------------------------------------
     //  OPENING HOURS
