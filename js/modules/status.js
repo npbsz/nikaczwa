@@ -24,6 +24,15 @@ export function getGarageStatus(cfg) {
   const lang = getCurrentLang();
   const t = getTranslations(lang);
 
+  // if notice banner is active and forceClosed is true, override open/closed status to closed
+  const vn = config.vacationNotice;
+  if (vn && vn.active && vn.forceClosed) {
+    return {
+      open: false,
+      text: t.status_closed || 'Closed'
+    };
+  }
+
   // Get current time in Europe/Warsaw timezone
   const { day: currentDay, hour: currentHour, minute: currentMinute } = getWarsawTime();
 

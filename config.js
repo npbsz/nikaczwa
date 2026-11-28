@@ -11,6 +11,7 @@ export const config = {
   // ----------------------------------------------------------
   vacationNotice: {
     active: true,
+    forceClosed: false, // Set true (while active is true) to override the open/closed badge to Closed
     badge: {
       pl: "Komunikat",
       en: "Notice",
@@ -33,9 +34,9 @@ export const config = {
       uk: "Nika Автосервіс"
     },
     tagline: {
-      pl: "Profesjonalny serwis samochodowy w Częstochowie",
-      en: "Professional Auto Service in Częstochowa",
-      uk: "Професійне автоteхобслуговування у Ченстохові"
+      pl: "Warsztat samochodowy w Częstochowie",
+      en: "Car repair workshop in Częstochowa",
+      uk: "Автосервіс у Ченстохові"
     },
     phone: "+48606791204",
     phoneDisplay: "+48 606 791 204",
@@ -53,15 +54,21 @@ export const config = {
     // ----------------------------------------------------------
     hours: [
       {
-        days: { pl: "Poniedziałek - Piątek", en: "Monday - Friday", uk: "Понеділок - П'ятниця" },
+        days: { pl: "Poniedziałek - Piątek", 
+                en: "Monday - Friday", 
+                uk: "Понеділок - П'ятниця" },
         time: "08:00 - 17:00",
         openHour: 8,
         closeHour: 17,
         daysOfWeek: [1, 2, 3, 4, 5]
       },
       {
-        days: { pl: "Sobota - Niedziela", en: "Saturday - Sunday", uk: "Субота - Неділя" },
-        time: { pl: "Zamknięte", en: "Closed", uk: "Зачинено" },
+        days: { pl: "Sobota - Niedziela", 
+                en: "Saturday - Sunday", 
+                uk: "Субота - Неділя" },
+        time: { pl: "Zamknięte", 
+                en: "Closed", 
+                uk: "Зачинено" },
         openHour: null,
         closeHour: null,
         daysOfWeek: [6, 0]
