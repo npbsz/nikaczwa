@@ -389,6 +389,15 @@
   min-height: 700px;
   overflow: auto;
 }
+.cal-gdpr-notice {
+  margin-top: 0.75rem;
+  color: #64748b;
+  font-size: 0.85rem;
+}
+.cal-gdpr-notice a {
+  color: #2563eb;
+  text-decoration: underline;
+}
 
 /* ── 4. Location & Map Section ───────────────────────────── */
 .location-section {

@@ -59,6 +59,11 @@ export const translations = {
 
     booking_title: "Zarezerwuj Wizytę",
     booking_subtitle: "Wybierz dzień i godzinę, która Ci pasuje.",
+    cal_gdpr_lead: "Administratorem Twoich danych osobowych podanych w formularzu rezerwacji jest ",
+    cal_gdpr_location: " z siedzibą w Częstochowie (NIP: ",
+    cal_gdpr_processing: " Dane przetwarzamy w celu umówienia i realizacji spotkania za pośrednictwem narzędzia ",
+    cal_gdpr_policy_lead: ". Szczegóły dotyczące przetwarzania danych oraz Twoich praw znajdziesz w naszej ",
+    cal_gdpr_policy_link: "Polityce prywatności",
 
     location_title: "Jak Dojechać",
     location_subtitle: "Znajdziesz nas w Częstochowie — łatwy dojazd i parking",
@@ -137,6 +142,11 @@ export const translations = {
 
     booking_title: "Book an Appointment",
     booking_subtitle: "Pick a day and time that works for you.",
+    cal_gdpr_lead: "The controller of your personal data provided in the booking form is ",
+    cal_gdpr_location: " based in Częstochowa (NIP: ",
+    cal_gdpr_processing: " We process your data to arrange and carry out the appointment using ",
+    cal_gdpr_policy_lead: ". Details about data processing and your rights can be found in our ",
+    cal_gdpr_policy_link: "Privacy Policy",
 
     location_title: "Get Directions",
     location_subtitle: "Find us in Częstochowa — easy access and parking on site",
@@ -215,6 +225,11 @@ export const translations = {
 
     booking_title: "Записатися на прийом",
     booking_subtitle: "Оберіть зручний день та час онлайн.",
+    cal_gdpr_lead: "Володільцем ваших персональних даних, наданих у формі бронювання, є ",
+    cal_gdpr_location: " з місцезнаходженням у Ченстохові (NIP: ",
+    cal_gdpr_processing: " Ми обробляємо ваші дані для призначення та проведення зустрічі за допомогою ",
+    cal_gdpr_policy_lead: ". Детальну інформацію про обробку даних і ваші права можна знайти у нашій ",
+    cal_gdpr_policy_link: "Політиці конфіденційності",
 
     location_title: "Як дістатися",
     location_subtitle: "Знайдіть нас у Ченстохові — зручний під'їзд і паркування на місці",

@@ -19,6 +19,9 @@ function initBusinessInfo(config) {
   const business = config.business;
   const phoneHref = 'tel:' + business.phone;
 
+  const bookingNip = document.getElementById('booking-nip');
+  if (bookingNip) bookingNip.textContent = business.nip;
+
   ['hero-address-text', 'location-address-text', 'footer-address'].forEach(function (id) {
     const element = document.getElementById(id);
     if (element) element.textContent = business.address.full;
