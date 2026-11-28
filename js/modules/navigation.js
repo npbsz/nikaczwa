@@ -15,26 +15,29 @@ export function initMobileNav() {
   const navMenu = document.querySelector('.nav-menu');
   if (!hamburger || !navMenu) return;
 
+  function closeMenu() {
+    navMenu.classList.remove('open');
+    hamburger.classList.remove('open');
+    hamburger.setAttribute('aria-expanded', 'false');
+  }
+
   // Toggle menu open/closed
   hamburger.addEventListener('click', function (e) {
     e.stopPropagation();
     const isOpen = navMenu.classList.toggle('open');
+    hamburger.classList.toggle('open', isOpen);
     hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
   });
 
   // Close menu when any nav link is clicked
   navMenu.querySelectorAll('a').forEach(function (link) {
-    link.addEventListener('click', function () {
-      navMenu.classList.remove('open');
-      hamburger.setAttribute('aria-expanded', 'false');
-    });
+    link.addEventListener('click', closeMenu);
   });
 
   // Close menu on click outside
   document.addEventListener('click', function (e) {
     if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) {
-      navMenu.classList.remove('open');
-      hamburger.setAttribute('aria-expanded', 'false');
+      closeMenu();
     }
   });
 }
