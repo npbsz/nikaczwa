@@ -66,6 +66,10 @@ export const translations = {
     location_navigate_btn: "Wyznacz trasę",
     location_today: "Dziś",
     location_closed_text: "Zamknięte",
+    map_accessible_label: "Mapa Google z lokalizacją warsztatu",
+    map_consent_lead: "Klikając poniżej, wyrażasz zgodę na załadowanie mapy z serwerów Google oraz przekazanie Twojego adresu IP zgodnie z ",
+    map_consent_privacy: "Polityką prywatności",
+    map_consent_button: "Załaduj mapę Google",
 
     footer_tagline: "Warsztat samochodowy w Częstochowie",
     footer_links_title: "Nawigacja",
@@ -140,6 +144,10 @@ export const translations = {
     location_navigate_btn: "Open in Maps",
     location_today: "Today",
     location_closed_text: "Closed",
+    map_accessible_label: "Google Map showing the workshop location",
+    map_consent_lead: "By clicking below, you consent to loading the map from Google's servers and the transfer of your IP address in accordance with ",
+    map_consent_privacy: "Privacy Policy",
+    map_consent_button: "Load Google Maps",
 
     footer_tagline: "Car repair workshop in Częstochowa",
     footer_links_title: "Navigation",
@@ -214,6 +222,10 @@ export const translations = {
     location_navigate_btn: "Відкрити на карті",
     location_today: "Сьогодні",
     location_closed_text: "Зачинено",
+    map_accessible_label: "Карта Google з розташуванням майстерні",
+    map_consent_lead: "Натискаючи нижче, ви погоджуєтеся на завантаження карти із серверів Google та передавання вашої IP-адреси відповідно до ",
+    map_consent_privacy: "Політики конфіденційності",
+    map_consent_button: "Завантажити карту Google",
 
     footer_tagline: "Автосервіс у Ченстохові",
     footer_links_title: "Навігація",

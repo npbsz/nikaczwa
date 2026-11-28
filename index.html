@@ -430,7 +430,13 @@
                 loading="lazy"
                 referrerpolicy="no-referrer-when-downgrade"
                 aria-label="Mapa Google z lokalizacją warsztatu"
+                data-i18n-aria="map_accessible_label"
               ></iframe>
+              <div class="map-consent" id="map-consent-overlay">
+                <img class="map-consent__icon" src="assets/google-maps-old-svgrepo-com.svg" alt="" aria-hidden="true" width="64" height="64" />
+                <p><em><span data-i18n="map_consent_lead">Klikając poniżej, wyrażasz zgodę na załadowanie mapy z serwerów Google oraz przekazanie Twojego adresu IP zgodnie z </span><a href="polityka-prywatnosci.html" data-i18n="map_consent_privacy">Polityką prywatności</a>.</em></p>
+                <button class="btn-primary" id="map-consent-button" type="button" data-i18n="map_consent_button">Załaduj mapę Google</button>
+              </div>
             </div>
           </div>
 
@@ -457,6 +463,7 @@
           <li><a href="#services" class="footer-link" data-i18n="nav_services">Usługi</a></li>
           <li><a href="#booking" class="footer-link" data-i18n="nav_booking">Rezerwacja</a></li>
           <li><a href="#location" class="footer-link" data-i18n="nav_location">Godziny i dojazd</a></li>
+          <li><a href="polityka-prywatnosci.html" class="footer-link">Polityka prywatności</a></li>
         </ul>
       </div>
 

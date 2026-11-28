@@ -10,7 +10,7 @@ import { getCurrentLang, getTranslations } from './i18n.js';
 let activeConfig = null;
 
 /**
- * Initializes the Google Maps embed iframe src.
+ * Loads the Google Maps embed after the visitor gives consent.
  *
  * @param {Object} [config]
  */
@@ -19,11 +19,17 @@ export function initMap(config) {
   const currentConfig = activeConfig || window.NIKA_CONFIG || {};
 
   const mapIframe = document.getElementById('map-iframe');
-  if (!mapIframe) return;
+  const consentOverlay = document.getElementById('map-consent-overlay');
+  const consentButton = document.getElementById('map-consent-button');
+  if (!mapIframe || !consentOverlay || !consentButton) return;
 
-  if (currentConfig.integrations && currentConfig.integrations.mapsEmbedUrl) {
-    mapIframe.src = currentConfig.integrations.mapsEmbedUrl;
-  }
+  const mapUrl = currentConfig.integrations && currentConfig.integrations.mapsEmbedUrl;
+  if (!mapUrl) return;
+
+  consentButton.addEventListener('click', function () {
+    mapIframe.src = mapUrl;
+    consentOverlay.remove();
+  });
 }
 
 /**
