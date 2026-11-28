@@ -27,6 +27,9 @@ export const translations = {
     hero_tag_fast: "Szybka diagnostyka",
     hero_tag_expert: "Doświadczony mechanik",
 
+    reviews_title: "Opinie w Google",
+    reviews_cta_rate: "Oceń nas w Google",
+
     status_open: "Otwarte teraz",
     status_closed: "Zamknięte",
 
@@ -98,6 +101,9 @@ export const translations = {
     hero_tag_fast: "Fast Diagnostics",
     hero_tag_expert: "Experienced Mechanic",
 
+    reviews_title: "Google Reviews",
+    reviews_cta_rate: "Rate us on Google",
+
     status_open: "Open Now",
     status_closed: "Closed",
 
@@ -168,6 +174,9 @@ export const translations = {
     hero_tag_quality: "Гарантія якості",
     hero_tag_fast: "Швидка діагностика",
     hero_tag_expert: "Досвідчені механіки",
+
+    reviews_title: "Відгуки в Google",
+    reviews_cta_rate: "Оцінити нас у Google",
 
     status_open: "Відчинено",
     status_closed: "Зачинено",

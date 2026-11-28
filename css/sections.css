@@ -18,7 +18,14 @@
   display: grid;
   grid-template-columns: 1fr 380px;
   gap: 3rem;
-  align-items: center;
+  align-items: end;
+}
+
+.hero__aside {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
 }
 
 .hero__headline {
@@ -88,6 +95,74 @@
 .hero-card__hours-link:hover,
 .hero-card__hours-link:focus-visible {
   color: var(--color-secondary);
+}
+
+.hero-reviews {
+  width: 100%;
+  padding: 12px 18px;
+  border-radius: var(--radius-md);
+  background: rgba(10, 22, 40, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hero-reviews__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.hero-reviews__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.hero-reviews__google-icon {
+  flex-shrink: 0;
+}
+
+.hero-reviews__link {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color var(--transition-fast);
+  white-space: nowrap;
+}
+
+.hero-reviews__link:hover,
+.hero-reviews__link:focus-visible {
+  color: var(--color-white);
+}
+
+.hero-reviews__rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero-reviews__stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.hero-reviews__score {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-white);
 }
 
 /* ── 2. Services Section ─────────────────────────────────── */

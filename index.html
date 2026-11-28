@@ -148,48 +148,76 @@
           </div>
         </div>
 
-        <div class="hero__card hero-card" aria-label="Podstawowe informacje">
-          <div class="hero-card__section">
-            <div class="hero-card__label">
-              <span aria-hidden="true">
-                <svg class="svg-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                  <circle cx="12" cy="10" r="3"/>
-                </svg>
-              </span>
-              <span data-i18n="info_address_label">Adres</span>
+        <div class="hero__aside">
+          <div class="hero__card hero-card" aria-label="Podstawowe informacje">
+            <div class="hero-card__section">
+              <div class="hero-card__label">
+                <span aria-hidden="true">
+                  <svg class="svg-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </span>
+                <span data-i18n="info_address_label">Adres</span>
+              </div>
+              <div class="hero-card__value">
+                <a href="#" id="hero-address-text" class="hero-card__address-link" data-navigate-btn aria-label="Otwórz adres w mapach"></a>
+              </div>
             </div>
-            <div class="hero-card__value">
-              <a href="#" id="hero-address-text" class="hero-card__address-link" data-navigate-btn aria-label="Otwórz adres w mapach"></a>
+            <div class="hero-card__divider"></div>
+            <div class="hero-card__section">
+              <div class="hero-card__label">
+                <span aria-hidden="true">
+                  <svg class="svg-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polyline points="12 6 12 12 16 14"/>
+                  </svg>
+                </span>
+                <span data-i18n="info_hours_label">Godziny otwarcia</span>
+              </div>
+              <div class="hero-card__value">
+                <a href="#location" id="hero-today-hours" class="hero-card__hours-link"></a>
+              </div>
+            </div>
+            <div class="hero-card__divider"></div>
+            <div class="hero-card__section">
+              <div class="hero-card__label">
+                <span aria-hidden="true">
+                  <svg class="svg-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </span>
+                <span data-i18n="info_phone_label">Telefon</span>
+              </div>
+              <div class="hero-card__value">
+                <a href="#" id="hero-phone-link" class="hero-card__phone-link"></a>
+              </div>
             </div>
           </div>
-          <div class="hero-card__divider"></div>
-          <div class="hero-card__section">
-            <div class="hero-card__label">
-              <span aria-hidden="true">
-                <svg class="svg-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="10"/>
-                  <polyline points="12 6 12 12 16 14"/>
+
+          <div class="hero-reviews" id="hero-reviews">
+            <div class="hero-reviews__top">
+              <span class="hero-reviews__brand">
+                <svg class="hero-reviews__google-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+                  <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.21 7.24 24 12 24z"/>
+                  <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.94 0 11.68s.37 4.21 1.02 5.5l4.01-3.14z"/>
+                  <path fill="#EA4335" d="M12 4.75c1.79 0 3.4.62 4.67 1.83l3.5-3.5C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.79 1.02 6.82l4.01 3.14C6.01 6.94 8.76 4.75 12 4.75z"/>
                 </svg>
+                <span data-i18n="reviews_title">Opinie w Google</span>
               </span>
-              <span data-i18n="info_hours_label">Godziny otwarcia</span>
+              <a
+                href="#"
+                id="hero-reviews-link"
+                class="hero-reviews__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="reviews_cta_rate"
+              >Oceń nas w Google</a>
             </div>
-            <div class="hero-card__value">
-              <a href="#location" id="hero-today-hours" class="hero-card__hours-link"></a>
-            </div>
-          </div>
-          <div class="hero-card__divider"></div>
-          <div class="hero-card__section">
-            <div class="hero-card__label">
-              <span aria-hidden="true">
-                <svg class="svg-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-                </svg>
-              </span>
-              <span data-i18n="info_phone_label">Telefon</span>
-            </div>
-            <div class="hero-card__value">
-              <a href="#" id="hero-phone-link" class="hero-card__phone-link"></a>
+            <div class="hero-reviews__rating">
+              <div class="hero-reviews__stars" id="hero-reviews-stars" role="img" aria-label="4.4 / 5"></div>
+              <span class="hero-reviews__score" id="hero-reviews-score">4.4 (~50)</span>
             </div>
           </div>
         </div>
