@@ -18,9 +18,9 @@ export const config = {
       uk: "Повідомлення"
     },
     message: {
-      pl: "This website is currently in active development. You may encounter bugs, incomplete features, or placeholder content.",
-      en: "This website is currently in active development. You may encounter bugs, incomplete features, or placeholder content.",
-      uk: "This website is currently in active development. You may encounter bugs, incomplete features, or placeholder content."
+      pl: "This website is currently in active development. You may encounter bugs, incomplete features, or placeholder content. The booking form is not yet functional and connected to a dummy email address. Please contact us directly via phone to schedule an appointment.",
+      en: "This website is currently in active development. You may encounter bugs, incomplete features, or placeholder content. The booking form is not yet functional and connected to a dummy email address. Please contact us directly via phone to schedule an appointment.",
+      uk: "This website is currently in active development. You may encounter bugs, incomplete features, or placeholder content. The booking form is not yet functional and connected to a dummy email address. Please contact us directly via phone to schedule an appointment."
     }
   },
 

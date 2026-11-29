@@ -1,13 +1,15 @@
 /*  NIKA AUTOSERWIS – Page Sections (css/sections.css)*/
 
 /* ── Privacy Policy Page ─────────────────────────────────── */
-.privacy-page {
+.privacy-page,
+.terms-page {
   min-height: 60vh;
   padding-block: 4rem;
   background-color: var(--color-white);
 }
 
-.privacy-content {
+.privacy-content,
+.terms-content {
   max-width: 900px;
   margin-inline: auto;
   padding: clamp(1.5rem, 5vw, 3.5rem);
@@ -16,7 +18,8 @@
   border-radius: var(--radius-md);
 }
 
-.privacy-content h1 {
+.privacy-content h1,
+.terms-content h1 {
   margin-bottom: 1.5rem;
 }
 
@@ -409,7 +412,8 @@
 .services-section,
 .booking-section,
 .location-section,
-.privacy-page {
+.privacy-page,
+.terms-page {
   position: relative;
   isolation: isolate;
 }
@@ -417,7 +421,8 @@
 .services-section::before,
 .booking-section::before,
 .location-section::before,
-.privacy-page::before {
+.privacy-page::before,
+.terms-page::before {
   content: '';
   position: absolute;
   inset: 0;

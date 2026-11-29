@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pl" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Regulamin świadczenia usług drogą elektroniczną – Nika Autoserwis." />
+  <meta name="theme-color" content="#015FB4" />
+  <meta name="robots" content="noindex" />
+
+  <title>Regulamin – Nika Autoserwis</title>
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!--header-->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+
+      <a href="index.html" class="nav-logo" aria-label="Nika Autoserwis - strona główna">
+        <img src="assets/logo.svg" alt="Nika Autoserwis logo" width="220" height="100" />
+      </a>
+
+      <button class="hamburger" id="hamburger-btn" aria-label="Otwórz menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Nawigacja główna">
+        <ul class="nav-list">
+          <li><a href="index.html#services" class="nav-link" data-i18n="nav_services">Usługi</a></li>
+          <li><a href="index.html#booking" class="nav-link" data-i18n="nav_booking">Rezerwacja</a></li>
+          <li><a href="index.html#location" class="nav-link" data-i18n="nav_location">Godziny i dojazd</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#" class="btn-call-header" id="header-phone-link" aria-label="Zadzwoń do nas" data-i18n-aria="nav_call">
+          <span class="btn-call-header__icon" aria-hidden="true">
+            <svg class="svg-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </span>
+        </a>
+
+        <div class="lang-dropdown lang-selector" id="lang-dropdown">
+          <button class="lang-btn" id="lang-btn" data-lang-btn aria-haspopup="listbox" aria-expanded="false" aria-label="Wybierz język">
+            <span class="lang-btn__flag" id="lang-btn-flag" data-lang-flag>
+              <svg class="lang-flag" viewBox="0 0 640 480" width="18" height="13.5" aria-hidden="true">
+                <g fill-rule="evenodd"><path fill="#fff" d="M640 480H0V0h640z"/><path fill="#dc143c" d="M640 480H0V240h640z"/></g>
+              </svg>
+            </span>
+            <span class="lang-btn__code" id="lang-btn-code" data-lang-label>Polski</span>
+            <span class="lang-btn__chevron" aria-hidden="true">
+              <svg class="svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </span>
+          </button>
+          <ul class="lang-menu" id="lang-menu" role="listbox" aria-label="Dostępne języki">
+            <li class="lang-option" role="option" data-lang-option="pl" tabindex="0">
+              <span class="lang-option__flag" aria-hidden="true">
+                <svg class="lang-flag" viewBox="0 0 640 480" width="18" height="13.5">
+                  <g fill-rule="evenodd"><path fill="#fff" d="M640 480H0V0h640z"/><path fill="#dc143c" d="M640 480H0V240h640z"/></g>
+                </svg>
+              </span>
+              <span class="lang-option__name" data-i18n="lang_pl">Polski</span>
+            </li>
+            <li class="lang-option" role="option" data-lang-option="en" tabindex="0">
+              <span class="lang-option__flag" aria-hidden="true">
+                <svg class="lang-flag" viewBox="0 0 640 480" width="18" height="13.5">
+                  <path fill="#012169" d="M0 0h640v480H0z"/><path fill="#FFF" d="m75 0 244 181L562 0h78v62L400 241l240 178v61h-80L320 301 81 480H0v-60l239-178L0 64V0h75z"/><path fill="#C8102E" d="m424 288 216 159v33L380 288h44zm-208 0-216 160v32l260-192h-44zM216 192 0 32V0l260 192h-44zm208 0L640 33V0L380 192h44z"/><path fill="#FFF" d="M240 0h160v480H240zM0 160h640v160H0z"/><path fill="#C8102E" d="M267 0h106v480H267zM0 187h640v106H0z"/>
+                </svg>
+              </span>
+              <span class="lang-option__name" data-i18n="lang_en">English</span>
+            </li>
+            <li class="lang-option" role="option" data-lang-option="uk" tabindex="0">
+              <span class="lang-option__flag" aria-hidden="true">
+                <svg class="lang-flag" viewBox="0 0 640 480" width="18" height="13.5">
+                  <g fill-rule="evenodd" stroke-width="1pt"><path fill="#ffd700" d="M0 240h640v240H0z"/><path fill="#0057b7" d="M0 0h640v240H0z"/></g>
+                </svg>
+              </span>
+              <span class="lang-option__name" data-i18n="lang_uk">Українська</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="terms-page">
+      <div class="container">
+        <div class="terms-content">
+          <h1>Regulamin Świadczenia Usług Drogą Elektroniczną</h1>
+
+          <h2>1. Postanowienia ogólne</h2>
+          <ol>
+            <li>Niniejszy Regulamin określa zasady korzystania z serwisu internetowego dostępnego pod adresem: <b>PlaceHolderWebsiteAddress</b> (dalej jako „Serwis”), w tym zasady świadczenia usług drogą elektroniczną przez Usługodawcę.</li>
+            <li>Właścicielem i administratorem Serwisu oraz Usługodawcą jest: <b>PlaceHolderOperatorName</b>, wykonujący działalność gospodarczą pod adresem: woj. ŚLĄSKIE, pow. Częstochowa, gm. Częstochowa, miejsc. Częstochowa, ul. Kiedrzyńska 14, 42-202, NIP: 9491526086, REGON: 368913267 (dalej jako „Usługodawca”).</li>
+            <li>Kontakt z Usługodawcą możliwy jest drogą elektroniczną pod adresem e-mail: <b>PlaceHolderContactEmail</b>.</li>
+            <li>Regulamin jest udostępniany nieodpłatnie za pośrednictwem Serwisu w formie umożliwiającej jego pozyskanie, odtwarzanie i utrwalanie za pomocą systemu teleinformatycznego, którym posługuje się Użytkownik.</li>
+            <li>Korzystanie z Serwisu oznacza zapoznanie się z treścią niniejszego Regulaminu oraz akceptację jego postanowień.</li>
+          </ol>
+
+          <h2>2. Rodzaj i zakres usług świadczonych drogą elektroniczną</h2>
+          <ol>
+            <li>Usługodawca świadczy za pośrednictwem Serwisu następujące nieodpłatne usługi drogą elektroniczną:
+              <ul>
+                <li>udostępnianie treści informacyjnych oraz prezentacja oferty Usługodawcy w ramach stron Serwisu,</li>
+                <li>umożliwienie rezerwacji terminu spotkania lub konsultacji za pośrednictwem zintegrowanego formularza rezerwacyjnego (Cal.com),</li>
+                <li>umożliwienie wyświetlenia lokalizacji Usługodawcy na interaktywnej mapie (Google Maps) po uprzednim wyrażeniu zgody przez Użytkownika.</li>
+              </ul>
+            </li>
+            <li>Umowa o świadczenie usług drogą elektroniczną w zakresie przeglądania treści Serwisu zostaje zawarta z chwilą wejścia Użytkownika na stronę Serwisu i ulega rozwiązaniu z chwilą opuszczenia Serwisu.</li>
+            <li>Umowa o świadczenie usługi polegającej na rezerwacji terminu spotkania zostaje zawarta z chwilą przesłania wypełnionego formularza rezerwacyjnego i ulega rozwiązaniu z chwilą potwierdzenia, odwołania lub odbycia zarezerwowanego spotkania.</li>
+            <li>Korzystanie z powyższych funkcjonalności Serwisu jest dla Użytkownika bezpłatne. Ewentualne warunki odpłatności za właściwe usługi realizowane podczas lub w wyniku umówionego spotkania ustalane są indywidualnie między stronami.</li>
+          </ol>
+
+          <h2>3. Wymagania techniczne</h2>
+          <ol>
+            <li>Do prawidłowego korzystania z Serwisu oraz jego funkcjonalności niezbędne są:
+              <ul>
+                <li>urządzenie końcowe (komputer, tablet lub smartfon) z dostępem do sieci Internet,</li>
+                <li>aktualna przeglądarka internetowa obsługująca standardy HTML5, CSS3 oraz JavaScript (np. Chrome, Firefox, Safari, Edge, Opera),</li>
+                <li>włączona obsługa plików cookies w zakresie niezbędnym do działania wybranej funkcjonalności (np. widżetu rezerwacji),</li>
+                <li>aktywne konto poczty elektronicznej (e-mail) – w przypadku korzystania z formularza rezerwacji spotkań.</li>
+              </ul>
+            </li>
+          </ol>
+
+          <h2>4. Prawa i obowiązki Użytkownika</h2>
+          <ol>
+            <li>Użytkownik zobowiązany jest do korzystania z Serwisu w sposób zgodny z obowiązującym prawem, postanowieniami niniejszego Regulaminu oraz dobrymi obyczajami.</li>
+            <li><b>Zakaz dostarczania treści bezprawnych:</b> Użytkownika obowiązuje bezwzględny zakaz dostarczania za pośrednictwem Serwisu (w tym w polach formularza rezerwacyjnego) treści o charakterze bezprawnym, obraźliwym, naruszającym dobra osobiste lub prawa osób trzecich, a także treści zawierających złośliwe oprogramowanie.</li>
+            <li>Użytkownik dokonujący rezerwacji terminu spotkania zobowiązany jest do podania danych prawdziwych i aktualnych, niezbędnych do kontaktu i potwierdzenia rezerwacji.</li>
+          </ol>
+
+          <h2>5. Rezerwacja spotkań (Cal.com)</h2>
+          <ol>
+            <li>Rezerwacja terminów odbywa się za pomocą osadzonego narzędzia zewnętrznego dostarczanego przez Cal.com, Inc.</li>
+            <li>Po wyborze terminu i wysłaniu formularza Użytkownik otrzymuje potwierdzenie rezerwacji na podany adres e-mail wraz ze szczegółami dotyczącymi zmiany terminu lub odwołania spotkania.</li>
+            <li>Usługodawca zastrzega sobie prawo do kontaktu z Użytkownikiem w celu potwierdzenia lub uzgodnienia nowego terminu spotkania w przypadku wystąpienia zdarzeń losowych lub problemów technicznych.</li>
+          </ol>
+
+          <h2>6. Postępowanie reklamacyjne</h2>
+          <ol>
+            <li>Użytkownik ma prawo składać reklamacje dotyczące funkcjonowania Serwisu oraz świadczenia usług drogą elektroniczną.</li>
+            <li>Reklamację należy przesłać drogą elektroniczną na adres e-mail Usługodawcy: <b>PlaceHolderContactEmail</b>.</li>
+            <li>W zgłoszeniu reklamacyjnym zaleca się podanie opisu nieprawidłowości, daty jej wystąpienia oraz danych kontaktowych Użytkownika umożliwiających udzielenie odpowiedzi.</li>
+            <li>Usługodawca rozpatruje reklamację niezwłocznie, nie później niż w terminie 14 dni kalendarzowych od dnia jej otrzymania, i informuje Użytkownika o sposobie jej rozpatrzenia na adres e-mail, z którego przesłano zgłoszenie.</li>
+          </ol>
+
+          <h2>7. Ochrona danych osobowych</h2>
+          <ol>
+            <li>Zasady przetwarzania danych osobowych Użytkowników oraz wykorzystywania plików cookies zostały szczegółowo określone w <a href="polityka-prywatnosci.html">Polityce Prywatności</a> dostępnej w Serwisie.</li>
+          </ol>
+
+          <h2>8. Postanowienia końcowe</h2>
+          <ol>
+            <li>Wszelkie treści, grafiki, logotypy oraz układ graficzny zamieszczone w Serwisie podlegają ochronie prawnej na podstawie przepisów ustawy o prawie autorskim i prawach pokrewnych.</li>
+            <li>Usługodawca zastrzega sobie prawo do wprowadzania zmian w niniejszym Regulaminie z ważnych przyczyn (np. zmiana przepisów prawa, zmiana funkcjonalności Serwisu lub zmiana danych rejestrowych Usługodawcy). Zmiany wchodzą w życie z dniem ich opublikowania w Serwisie.</li>
+            <li>W sprawach nieuregulowanych niniejszym Regulaminem zastosowanie mają odpowiednie przepisy prawa polskiego, w szczególności Kodeksu cywilnego oraz ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!--footer -->
+  <footer class="site-footer" aria-label="Stopka strony">
+    <div class="container site-footer__inner">
+
+      <div class="footer-col footer-col--brand">
+        <a href="index.html" class="footer-logo" aria-label="Nika Autoserwis - powrót na górę">
+          <img src="assets/logo.svg" alt="Nika Autoserwis logo" width="180" height="82" class="footer-logo__img" />
+        </a>
+        <p class="footer-tagline" data-i18n="footer_tagline">Warsztat samochodowy w Częstochowie</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col__title" data-i18n="footer_links_title">Nawigacja</h4>
+        <ul class="footer-links">
+          <li><a href="index.html#services" class="footer-link" data-i18n="nav_services">Usługi</a></li>
+          <li><a href="index.html#booking" class="footer-link" data-i18n="nav_booking">Rezerwacja</a></li>
+          <li><a href="index.html#location" class="footer-link" data-i18n="nav_location">Godziny i dojazd</a></li>
+          <li><a href="polityka-prywatnosci.html" class="footer-link">Polityka prywatności</a></li>
+          <li><a href="regulamin.html" class="footer-link">Regulamin</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col__title" data-i18n="footer_contact_title">Kontakt</h4>
+        <ul class="footer-contact-list">
+          <li class="icon-text">
+            <span aria-hidden="true">
+              <svg class="svg-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </span>
+            <span id="footer-address"></span>
+          </li>
+          <li class="icon-text">
+            <span aria-hidden="true">
+              <svg class="svg-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </span>
+            <a href="#" id="footer-phone" class="footer-contact-link"></a>
+          </li>
+          <li class="icon-text">
+            <span aria-hidden="true">
+              <svg class="svg-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </span>
+            <a href="mailto:kontakt@nika-autoserwis.pl" id="footer-email" class="footer-contact-link">kontakt@nika-autoserwis.pl</a>
+          </li>
+          <li class="icon-text">
+            <span aria-hidden="true">
+              <svg class="svg-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="8" rx="2" ry="2"/>
+                <rect x="2" y="14" width="20" height="8" rx="2" ry="2"/>
+                <line x1="6" y1="6" x2="6.01" y2="6"/>
+                <line x1="6" y1="18" x2="6.01" y2="18"/>
+              </svg>
+            </span>
+            <span>
+              <span data-i18n="footer_nip">NIP</span>:
+              <span id="footer-nip"></span>
+            </span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p data-i18n="footer_copyright">© 2026 Nika Autoserwis. Wszelkie prawa zastrzeżone.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!--mobile bar-->
+  <div class="mobile-action-bar" aria-label="Szybkie akcje mobilne" role="navigation">
+    <div class="mobile-action-bar__inner">
+      <a href="#" class="mobile-action-bar__btn mobile-action-bar__btn--call" id="mobile-call-btn">
+        <span class="mobile-action-bar__btn-icon" aria-hidden="true">
+          <svg class="svg-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 1 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+        </span>
+        <span data-i18n="mobile_call">Zadzwoń</span>
+      </a>
+      <a href="index.html#location" class="mobile-action-bar__btn mobile-action-bar__btn--nav" data-navigate-btn>
+        <span class="mobile-action-bar__btn-icon" aria-hidden="true">
+          <svg class="svg-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+          </svg>
+        </span>
+        <span data-i18n="mobile_navigate">Nawiguj</span>
+      </a>
+    </div>
+  </div>
+
+  <!--scripts-->
+  <script type="module" src="js/app.js"></script>
+
+</body>
+</html>
